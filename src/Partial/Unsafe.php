@@ -1,8 +1,7 @@
 <?php
+declare(strict_types=1);
 
-$_unsafePartial = function ($f) {
+function _unsafePartial(callable $f): mixed
+{
     return $f(null);
-};
-
-$exports['_unsafePartial'] = $_unsafePartial;
-return $exports;
+}

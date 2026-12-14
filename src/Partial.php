@@ -1,7 +1,7 @@
 <?php
+declare(strict_types=1);
 
-$exports['_crashWith'] = function ($msg) {
+function _crashWith(string $msg): never
+{
     throw new \Exception($msg);
-};
-
-return $exports;
+}
